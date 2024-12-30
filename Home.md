@@ -19,31 +19,6 @@ Prerequisites
 	•	A code editor (e.g., [VS Code](https://code.visualstudio.com/)).
 	•	A modern web browser (e.g., Chrome, Firefox).
 
-Hello, World!
-
-Here’s your first JavaScript program:
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello JavaScript</title>
-</head>
-<body>
-    <h1>Welcome to JavaScript</h1>
-    <script>
-        console.log("Hello, World!");
-        alert("Hello, World!");
-    </script>
-</body>
-</html>
-
-Running Your Code
-	1.	Save the file as index.html.
-	2.	Open it in your browser.
-	3.	Check the console (right-click -> Inspect -> Console) to see the Hello, World! message.
-
 📖 Topics Covered in This Wiki
 	1.	Introduction to JavaScript
 	•	Variables, Data Types, and Operators
@@ -69,5 +44,3 @@ We welcome contributions to this Wiki! Feel free to:
 	•	Suggest new topics to include.
 
 Let’s make learning JavaScript a collaborative and enjoyable journey!
-
-	Ready to explore? Check out the next page: [Introduction to JavaScript](https://github.com/Niteshh-DeV/Javascript_Journey/wiki/_new#).
